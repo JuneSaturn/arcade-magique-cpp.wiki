@@ -1,8 +1,8 @@
 # Magic Arcade: TUI Editions
 
-> **Genres:** Action, Casual, Puzzle, and more
-> **Platforms:** 🖥️ Windows, macOS
-> **Tech stack:** C, C++, CMake
+> **Genres:** Action, Casual, Puzzle, and more\
+> **Platforms:** 🖥️ Windows, macOS\
+> **Tech stack:** C, C++, CMake\
 > **Languages:** English, French, Japanese, Korean
 
 ## Planned Games
